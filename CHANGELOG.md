@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0 — 2026-12-02
+
+- One ticket can change several repositories: file it with `repository: "multiple"` and a `repos` list in merge order, and the coding workflow makes one worktree and its pull requests per repository and merges them in that order.
+- A resumed run is told how the previous one ended: its stop reason, its last message, and the last command it saw finish or left running (`{{last_run}}`).
+- The coding workflow's new Checks section keeps test runs scoped to the change and runs heavy suites one at a time on the machine.
+- Your workflow file is never overwritten: to get the new texts, open Admin → Workflow and use "Use shipped text" on a stage.
+
 ## 0.17.0 — 2026-09-14
 
 - Report a bug from the app, and read what changed in each release, both from the footer.
